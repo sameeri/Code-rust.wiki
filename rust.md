@@ -5,6 +5,7 @@ A `systems programming language`
 ### Language characteristics
 
 * compiled
+* expression-oriented
 
 #### Use cases
 
