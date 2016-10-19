@@ -5,6 +5,10 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 
 * https://www.rust-lang.org/en-US/
 
+### Documentation
+
+* https://doc.rust-lang.org/std/index.html
+
 ### The book
 
 * https://doc.rust-lang.org/book/
