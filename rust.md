@@ -1,11 +1,6 @@
 ### What is rust?
 
-* Systems programming language
-* compiled language
-
-### Purpose
-
-Develop `systems programs` 
+A `systems programming language`
 
 #### Use cases
 
@@ -21,3 +16,10 @@ Develop `systems programs`
 * Speed 
 * Concurrency
 
+### Compiled?
+
+Yes.
+
+### Garbage collection?
+
+No.
