@@ -2,6 +2,10 @@
 
 A `systems programming language`
 
+### Language characteristics
+
+* compiled
+
 #### Use cases
 
 * Embedding in other languages
